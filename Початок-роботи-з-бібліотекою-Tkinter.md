@@ -32,5 +32,24 @@ window.mainloop()
 
 Змінити заголовок вікна із "Перша програма" на "Моя перша програма". Змінити напис "Програма працює!" на "Привіт:)". Змінити початкові розміри вікна.
 
+# Приклад програми із кнопкою
 
+```python
+import tkinter as tk 
+
+def f():
+    label["text"] = "Ви натиснули на кнопку"
+
+window = tk.Tk() 
+window.title("Програма з кнопкою")
+window.geometry("500x300")
+
+label = tk.Label(text="Натисніть на кнопку нижче")
+label.pack()
+
+button = tk.Button(text="Це кнопка", command=f)
+button.pack()
+
+window.mainloop()
+```
 
