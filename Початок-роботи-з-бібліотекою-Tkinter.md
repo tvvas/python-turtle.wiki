@@ -6,6 +6,6 @@ Python-бібліотека Tkinter дозволяє створювати вік
 
 Виконаємо наступні кроки:
 
-1. Відкрити Wing (ось такий значок 
-![зображення](https://user-images.githubusercontent.com/102948676/222568309-e8be8f2e-ebcb-470e-a0a6-0b9c75bf23ce.png =250x250)
- на робочому столі)  
+1. Відкрити Wing. Ось такий значок на робочому столі: 
+![зображення](https://user-images.githubusercontent.com/102948676/222568309-e8be8f2e-ebcb-470e-a0a6-0b9c75bf23ce.png)
+ 
