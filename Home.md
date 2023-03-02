@@ -1,1 +1,1 @@
-Welcome to the python-turtle wiki!
+[Початок роботи з бібліотекою Tkinter](https://github.com/tvvas/python-turtle/wiki/%D0%9F%D0%BE%D1%87%D0%B0%D1%82%D0%BE%D0%BA-%D1%80%D0%BE%D0%B1%D0%BE%D1%82%D0%B8-%D0%B7-%D0%B1%D1%96%D0%B1%D0%BB%D1%96%D0%BE%D1%82%D0%B5%D0%BA%D0%BE%D1%8E-Tkinter)
