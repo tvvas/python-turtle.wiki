@@ -14,6 +14,15 @@ Python-бібліотека Tkinter дозволяє створювати вік
 
 3. Вставити наступний код:
 ```python
+import tkinter as tk 
 
+window = tk.Tk() 
+window.title("Перша програма")
+window.geometry("500x300")
+
+label = tk.Label(text="Програма працює!")
+label.pack()
+
+window.mainloop()
 ```
  
