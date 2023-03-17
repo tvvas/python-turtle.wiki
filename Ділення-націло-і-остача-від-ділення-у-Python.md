@@ -57,3 +57,20 @@ print(a, b)
 10. Із випадаючого списку `Мова програмування` вибрати пункт `Python 3 (python 3.8)`
 11. В поле `Код програми` вставити код розв'язку
 12. Натиснути на кнопку `Відправити`
+
+# Наступні завдання
+
+Розв'язати наступні задачі:
+
+1. https://www.eolymp.com/uk/problems/9925
+2. https://www.eolymp.com/uk/problems/9927
+3. https://www.eolymp.com/uk/problems/9929
+4. https://www.eolymp.com/uk/problems/9933
+5. https://www.eolymp.com/uk/problems/9924
+6. https://www.eolymp.com/uk/problems/9926
+7. https://www.eolymp.com/uk/problems/9928
+8. https://www.eolymp.com/uk/problems/9934
+9. https://www.eolymp.com/uk/problems/906
+10. https://www.eolymp.com/uk/problems/903
+
+
