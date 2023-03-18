@@ -67,7 +67,9 @@ print(a, b)
 
 <details><summary>Інструкція для роботи онлайн</summary>
 1. Відкрийте онлайн-інтерпретатор 
+
  https://www.programiz.com/python-programming/online-compiler/
+
 2. Видаліть увесь код із текстового поля, над яким пише main.py
 3. Вставте у це текстове поле код із прикладу вище
 4. Натисніть кнопку `Run`
