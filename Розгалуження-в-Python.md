@@ -48,5 +48,17 @@ if x < y and y < z:
 Розв'язок:
 
 ```py
-
+x = int(input())
+if x > 0:
+    print("Додатне")
+elif x == 0:
+    print("Нуль")
+else:
+    print("Від'ємне")
 ``` 
+
+# Завдання:
+
+https://www.eolymp.com/uk/problems/923
+https://www.eolymp.com/uk/problems/902
+https://www.eolymp.com/uk/problems/903
