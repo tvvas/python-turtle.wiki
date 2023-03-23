@@ -60,5 +60,7 @@ else:
 # Завдання:
 
 https://www.eolymp.com/uk/problems/923
+
 https://www.eolymp.com/uk/problems/902
+
 https://www.eolymp.com/uk/problems/903
