@@ -2,7 +2,7 @@
 
 Розв'язок
 
-```
+```py
 n = int(input())
 mylist = list(map(int, input().split()))
 for i in range(n):
